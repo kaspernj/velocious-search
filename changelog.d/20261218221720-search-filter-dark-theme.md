@@ -1,0 +1,1 @@
+Render SearchFilter controls with dark surfaces and light text so the filter stays readable on dark-themed applications.
