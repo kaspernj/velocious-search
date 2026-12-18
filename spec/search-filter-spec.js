@@ -229,7 +229,7 @@ describe("search filter", () => {
     await view.findByTestId("buildGroupSearchFilter/condition/1")
     fireEvent.click(view.getByTestId("buildGroupSearchFilter/combinator/or"))
     await waitFor(() => {
-      expect(view.getByTestId("buildGroupSearchFilter/combinator/or").style.backgroundColor).toBe("rgb(15, 23, 42)")
+      expect(view.getByTestId("buildGroupSearchFilter/combinator/or").style.backgroundColor).toBe("rgb(29, 78, 216)")
     })
     fireEvent.click(view.getByTestId("buildGroupSearchFilter/condition/1/remove"))
     await waitFor(() => expect(view.queryByTestId("buildGroupSearchFilter/condition/1")).toBeNull())

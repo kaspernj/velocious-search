@@ -43,8 +43,8 @@ const SearchFilterPredicateOption = memo(shapeComponent(/** @augments {ShapeComp
         accessibilityRole="button"
         onPress={this.tt.onPress}
         style={styles[`predicateOption-${this.p.selected}`] ||= {
-          backgroundColor: this.p.selected ? "#dbeafe" : "#ffffff",
-          borderColor: this.p.selected ? "#2563eb" : "#d1d5db",
+          backgroundColor: this.p.selected ? "#1e3a5f" : "#1e293b",
+          borderColor: this.p.selected ? "#60a5fa" : "#475569",
           borderRadius: 8,
           borderWidth: 1,
           paddingHorizontal: 10,
@@ -54,7 +54,7 @@ const SearchFilterPredicateOption = memo(shapeComponent(/** @augments {ShapeComp
       >
         <Text
           style={styles[`predicateOptionLabel-${this.p.selected}`] ||= {
-            color: this.p.selected ? "#1d4ed8" : "#111827",
+            color: this.p.selected ? "#dbeafe" : "#cbd5e1",
             fontSize: 14
           }}
           testID={`${this.p.testID}/label`}

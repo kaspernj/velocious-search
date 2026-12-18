@@ -113,8 +113,8 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
     return (
       <View
         style={styles.conditionRow ||= {
-          backgroundColor: "#f8fafc",
-          borderColor: "#dbe3ec",
+          backgroundColor: "#142235",
+          borderColor: "#19304a",
           borderRadius: 12,
           borderWidth: 1,
           gap: 10,
@@ -135,8 +135,8 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
             accessibilityRole="button"
             onPress={this.tt.onFieldPress}
             style={styles.fieldButton ||= {
-              backgroundColor: "#ffffff",
-              borderColor: "#94a3b8",
+              backgroundColor: "#1e293b",
+              borderColor: "#475569",
               borderRadius: 8,
               borderWidth: 1,
               minWidth: 170,
@@ -146,7 +146,7 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
             testID={`${testID}/field`}
           >
             <Text
-              style={styles.fieldButtonLabel ||= {color: "#0f172a", fontSize: 14, fontWeight: "600"}}
+              style={styles.fieldButtonLabel ||= {color: "#e2e8f0", fontSize: 14, fontWeight: "600"}}
               testID={`${testID}/field/label`}
             >
               {translate(selectedField.label)}
@@ -156,8 +156,8 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
             accessibilityRole="button"
             onPress={this.tt.onPredicatePress}
             style={styles.predicateButton ||= {
-              backgroundColor: "#ffffff",
-              borderColor: "#94a3b8",
+              backgroundColor: "#1e293b",
+              borderColor: "#475569",
               borderRadius: 8,
               borderWidth: 1,
               minWidth: 150,
@@ -167,7 +167,7 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
             testID={`${testID}/predicate`}
           >
             <Text
-              style={styles.predicateButtonLabel ||= {color: "#0f172a", fontSize: 14}}
+              style={styles.predicateButtonLabel ||= {color: "#e2e8f0", fontSize: 14}}
               testID={`${testID}/predicate/label`}
             >
               {translate(predicateLabels[condition.predicate])}
@@ -178,8 +178,8 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
               accessibilityRole="button"
               onPress={this.tt.onNullValuePress}
               style={styles.nullValueButton ||= {
-                backgroundColor: "#ffffff",
-                borderColor: "#94a3b8",
+                backgroundColor: "#1e293b",
+                borderColor: "#475569",
                 borderRadius: 8,
                 borderWidth: 1,
                 paddingHorizontal: 10,
@@ -188,7 +188,7 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
               testID={`${testID}/nullValue`}
             >
               <Text
-                style={styles.nullValueButtonLabel ||= {color: "#0f172a", fontSize: 14}}
+                style={styles.nullValueButtonLabel ||= {color: "#e2e8f0", fontSize: 14}}
                 testID={`${testID}/nullValue/label`}
               >
                 {condition.valueText === "true" ? translate("Yes") : translate("No")}
@@ -201,11 +201,11 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
               onChangeText={this.tt.onValueChangeText}
               placeholder={condition.predicate === "in" || condition.predicate === "not_in" ? translate("One value per line") : translate("Value")}
               style={styles.valueInput ||= {
-                backgroundColor: "#ffffff",
-                borderColor: "#94a3b8",
+                backgroundColor: "#1e293b",
+                borderColor: "#475569",
                 borderRadius: 8,
                 borderWidth: 1,
-                color: "#0f172a",
+                color: "#f8fafc",
                 flexGrow: 1,
                 minWidth: 180,
                 paddingHorizontal: 10,
@@ -219,8 +219,8 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
             accessibilityRole="button"
             onPress={this.tt.onRemovePress}
             style={styles.removeButton ||= {
-              backgroundColor: "#fff1f2",
-              borderColor: "#fecdd3",
+              backgroundColor: "#7f1d1d",
+              borderColor: "#ef4444",
               borderRadius: 8,
               borderWidth: 1,
               paddingHorizontal: 10,
@@ -229,7 +229,7 @@ const SearchFilterConditionRow = memo(shapeComponent(/** @augments {ShapeCompone
             testID={`${testID}/remove`}
           >
             <Text
-              style={styles.removeButtonLabel ||= {color: "#be123c", fontSize: 14, fontWeight: "600"}}
+              style={styles.removeButtonLabel ||= {color: "#fee2e2", fontSize: 14, fontWeight: "600"}}
               testID={`${testID}/remove/label`}
             >
               {translate("Remove")}

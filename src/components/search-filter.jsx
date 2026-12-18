@@ -112,8 +112,8 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
     return (
       <View
         style={styles.root ||= {
-          backgroundColor: "#ffffff",
-          borderColor: "#cbd5e1",
+          backgroundColor: "#0b1829",
+          borderColor: "#19304a",
           borderRadius: 16,
           borderWidth: 1,
           gap: 12,
@@ -139,7 +139,7 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
               accessibilityRole="button"
               onPress={this.tt.onAndPress}
               style={styles[`combinatorAnd-${this.s.draftFilter.combinator}`] ||= {
-                backgroundColor: this.s.draftFilter.combinator === "and" ? "#0f172a" : "#f1f5f9",
+                backgroundColor: this.s.draftFilter.combinator === "and" ? "#1d4ed8" : "#1e293b",
                 borderRadius: 8,
                 paddingHorizontal: 11,
                 paddingVertical: 8
@@ -148,7 +148,7 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
             >
               <Text
                 style={styles[`combinatorAndLabel-${this.s.draftFilter.combinator}`] ||= {
-                  color: this.s.draftFilter.combinator === "and" ? "#ffffff" : "#334155",
+                  color: this.s.draftFilter.combinator === "and" ? "#eff6ff" : "#94a3b8",
                   fontSize: 13,
                   fontWeight: "600"
                 }}
@@ -161,7 +161,7 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
               accessibilityRole="button"
               onPress={this.tt.onOrPress}
               style={styles[`combinatorOr-${this.s.draftFilter.combinator}`] ||= {
-                backgroundColor: this.s.draftFilter.combinator === "or" ? "#0f172a" : "#f1f5f9",
+                backgroundColor: this.s.draftFilter.combinator === "or" ? "#1d4ed8" : "#1e293b",
                 borderRadius: 8,
                 paddingHorizontal: 11,
                 paddingVertical: 8
@@ -170,7 +170,7 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
             >
               <Text
                 style={styles[`combinatorOrLabel-${this.s.draftFilter.combinator}`] ||= {
-                  color: this.s.draftFilter.combinator === "or" ? "#ffffff" : "#334155",
+                  color: this.s.draftFilter.combinator === "or" ? "#eff6ff" : "#94a3b8",
                   fontSize: 13,
                   fontWeight: "600"
                 }}
@@ -185,8 +185,8 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
             disabled={catalog.length < 1}
             onPress={this.tt.onAddConditionPress}
             style={styles[`addButton-${catalog.length < 1}`] ||= {
-              backgroundColor: catalog.length < 1 ? "#e2e8f0" : "#eff6ff",
-              borderColor: catalog.length < 1 ? "#cbd5e1" : "#93c5fd",
+              backgroundColor: catalog.length < 1 ? "#1e293b" : "#1e3a5f",
+              borderColor: catalog.length < 1 ? "#334155" : "#60a5fa",
               borderRadius: 8,
               borderWidth: 1,
               paddingHorizontal: 11,
@@ -196,7 +196,7 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
           >
             <Text
               style={styles[`addButtonLabel-${catalog.length < 1}`] ||= {
-                color: catalog.length < 1 ? "#64748b" : "#1d4ed8",
+                color: catalog.length < 1 ? "#64748b" : "#dbeafe",
                 fontSize: 14,
                 fontWeight: "600"
               }}
@@ -208,7 +208,7 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
         </View>
         {catalog.length < 1 &&
           <Text
-            style={styles.emptyCatalog ||= {color: "#64748b", fontSize: 14}}
+            style={styles.emptyCatalog ||= {color: "#94a3b8", fontSize: 14}}
             testID={`${testID}/emptyCatalog`}
           >
             {translate("This model has no searchable fields.")}
@@ -233,7 +233,7 @@ const SearchFilter = memo(shapeComponent(/** @augments {ShapeComponent<SearchFil
         </View>
         {this.s.validationError &&
           <Text
-            style={styles.validationError ||= {color: "#b91c1c", fontSize: 14}}
+            style={styles.validationError ||= {color: "#fca5a5", fontSize: 14}}
             testID={`${testID}/validationError`}
           >
             {this.s.validationError}
